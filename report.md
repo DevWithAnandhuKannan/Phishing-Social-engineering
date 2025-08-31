@@ -1,13 +1,3 @@
-
-### **Instructions:**
-
-1.  **Save the Code:** Copy the entire content below and save it in a file named `report.md`.
-2.  **Save the Images:** Save all the screenshots you provided in the **same directory** as the `report.md` file.
-3.  **Rename the Images:** Rename the images sequentially in the order they appear in the report: `1.png`, `2.png`, `3.png`, and so on.
-
----
-
-```markdown
 # CTF Write-up: Credential Harvesting via Phishing
 
 **Objective:** The goal of this challenge was to perform a social engineering attack to capture user credentials. This was achieved by cloning a legitimate website, hosting it on a server accessible from the internet, and masking the URL to trick a victim into entering their login details.
